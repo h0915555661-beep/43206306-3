@@ -1,0 +1,6 @@
+{
+  "name": "GeoBIM Studio",
+  "description": "Parametric 3D BIM architectural modeling and WGS84 geospatial KML export studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
